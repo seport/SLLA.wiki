@@ -1,10 +1,12 @@
 # v1.0.0
+**Goal**
+* Set a foundation to build features on top of.
+
 **Features**
 * Refactor the entire app into ruby on rails
 * Improve the usability of the calendar page.
 * Set up a test suite.
 * Automate deployment and solidify a deployment process.
-* This release will not significantly change the usage of the app, but will set a foundation to build features on top of.
 
 # v1.1.0
 **Goal**
