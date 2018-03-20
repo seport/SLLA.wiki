@@ -10,11 +10,13 @@
 **Goal**
 * Generate engagement
 * Inform people about the protests happening near them
+
 **Questions**
 * Where are most protests being organized? (facebook, eventbrite, etc?)
 * Who is going to moderate? What is our moderation system?
 * How can we drive traffic to the website?
 * How can we get event organizers submitting their own events?
+
 **Features**
 * Mobile friendly layout
 
